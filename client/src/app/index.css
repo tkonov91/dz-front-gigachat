@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Подсветка кода */
+@import 'highlight.js/styles/github-dark.css';
+
+body {
+  font-family: 'Inter', sans-serif;
+}
